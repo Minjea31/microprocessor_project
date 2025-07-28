@@ -77,3 +77,11 @@
 - Language: C, C++
 - Library: OpenCV (졸음 감지용), WiringPi / sysfs (GPIO 제어), I2C
 - 통신: UART, Bluetooth
+
+---
+
+##🧑‍💻 기여자
+
+김민재: 집중 모드, 높이 조절, 통신 설계
+
+연수: 조명 제어, 졸음 감지, 절전 모드
