@@ -1,8 +1,4 @@
-# microprocessor_project
-
----
-
-# 🛠️ Motion Desk: 스마트 모션 데스크 프로젝트
+# Motion Desk · 스마트 모션 데스크
 
 이 프로젝트는 마이크로프로세서 기반의 스마트 책상 시스템입니다. 사용자 편의성과 집중력 향상을 위한 다양한 기능이 통합되어 있습니다.
 
@@ -43,22 +39,18 @@
 
 ---
 
-## 🧩 디렉토리 및 주요 파일 설명
+## 소스와 설계 자료
 
-| 디렉토리/파일명            | 설명 |
-|-----------------------------|------|
-| `main.c`                    | 전체 시스템 통합 제어 루프 |
-| `ultrasonic.c/h`            | 초음파 센서 거리 측정 모듈 |
-| `motor_ctrl.c/h`            | 모터 전/후진 제어 PWM 신호 |
-| `lcd.c/h`                   | LCD 초기화 및 출력 함수 |
-| `fan_temp.c`                | UART로 받은 온도에 따라 팬 제어 |
-| `sleep_detection.cpp`       | 카메라 기반 눈 감김 감지 및 UART 통신 |
-| `gpio_utils.c/h`            | GPIO 입출력 제어 유틸 |
-| `util_time.c/h`             | 날짜 출력 및 집중시간 저장 함수 |
-| `bluetooth_connect`         | Arduino에서 Bluetooth로 온습도 전송 |
-| `motor_ultrasonic_buttons.c`| 버튼 + 초음파로 높이 제어 |
-| `button_timer_lcd.c`        | 버튼 입력 + LCD + UART 입력에 따라 LCD on/off 제어 |
-| `serial.c`                  | UART 통신 테스트용 코드 |
+| 경로 | 역할 |
+| --- | --- |
+| [통합 제어 프로그램](project_minjae/final_project/main/main.c) | 높이 제어, LCD, 집중 시간 등 시스템 제어 |
+| [모터와 초음파](project_minjae/final_project/motor_ultra/) | 거리 측정과 모터 구동 |
+| [LCD 출력](project_minjae/final_project/lcd/), [시간 기록](project_minjae/final_project/common/util_time.c) | 표시 및 집중 시간 저장 |
+| [팬 제어](project_minjae/final_project/fan_ctrl/) | 환경 값에 따른 팬 PWM 제어 |
+| [Arduino 스케치](project_minjae/Arduino/) | 온습도 센서·시리얼·Bluetooth 실험 |
+| [카메라 기반 졸음 감지](project_yeonsu/sleep_detecion.cpp) | 눈 상태 감지와 UART 연동 |
+
+[설계 기록 PDF](마이크로프로세서_프로젝트_노션%20페이지.pdf)에 시스템 구성과 구현 기록을 정리했습니다.
 
 ---
 
